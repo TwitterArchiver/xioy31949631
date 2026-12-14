@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2114037940372521346",
+    "created_at": "2026-10-24T19:15:00.000Z",
+    "display_text_range": [
+      9,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T20:15:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114073187017462125"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2029070547980898304",
+          "start": 0,
+          "username": "Xuzigao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114073187017462125",
+    "in_reply_to_user_id": "2029070547980898304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114037940372521346",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xuzigao 这种狗样子要门槛你全家惨死街头了是不是"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3768,
+        "height": 1264,
+        "media_key": "13_2114037914124349441",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114037914124349441/img/5FL7iqWjkT0lMMcx.jpg",
+        "public_metrics": {
+          "view_count": 2451
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114037914124349441/vid/avc1/320x560/PZ67KUYpMFE_-txh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114037914124349441/vid/avc1/480x842/yKkwnfjbF9fJfhXd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114037914124349441/vid/avc1/720x1264/iEi9E5h_z8KhVYCF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114037914124349441/pl/nEtLb5HZrpL80nbL.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2114037940372521346",
+        "created_at": "2026-10-24T19:15:00.000Z",
+        "display_text_range": [
+          9,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114073187017462125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2029070547980898304",
+              "start": 0,
+              "username": "Xuzigao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114073187017462125",
+        "in_reply_to_user_id": "2029070547980898304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114037940372521346",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xuzigao 这种狗样子要门槛你全家惨死街头了是不是"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114037914124349441"
+          ]
+        },
+        "author_id": "2029070547980898304",
+        "conversation_id": "2114037940372521346",
+        "created_at": "2026-10-24T16:54:56.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114037940372521346"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "初中生"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UJzgGZtRfS",
+              "end": 36,
+              "expanded_url": "https://x.com/Xuzigao/status/2114037940372521346/video/1",
+              "media_key": "13_2114037914124349441",
+              "start": 13,
+              "url": "https://t.co/UJzgGZtRfS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114037940372521346",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114037914124349441"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5708,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 68,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#初中生 好无聊🥵🦶🧦🐣 https://t.co/UJzgGZtRfS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "你好呀我叫小雨\n14岁初三休学在家/双向/精分/od/自伤/喜欢东方project/音游\n只回fo同类 直fo就是喜欢泥 漏掉请私信\n学习药理ing 不提供任何药代\nip北京顺义 线下查无此人\n想加我墙内的私信我就好啦",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "出生2012.7,30",
+        "most_recent_tweet_id": "2114073187017462125",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113312799015550976/Zsw3pZAA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 236,
+          "like_count": 158,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 277
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:45:38.000Z",
+        "description": "本人初二🐧 3210272582\n骂我我又不会少块肉随便你们开心就好\n🚪88",
+        "id": "2029070547980898304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114037940372521346",
+        "name": "sad",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029070547980898304/1792730156",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113282543768174592/3D7h7d22_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 4,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "Xuzigao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

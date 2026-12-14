@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2116655872311247268",
+    "created_at": "2026-10-31T22:17:40.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T23:17:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116655872311247268"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/1227uwu/status…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/1227uwu/status/2116405404720890215",
+          "start": 2,
+          "url": "https://t.co/WeI6KwCRk3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116655872311247268",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116405404720890215",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "？ https://t.co/WeI6KwCRk3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 263,
+        "media_key": "3_2116405400157450240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV77f40acAA4LTg.jpg",
+        "width": 567
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2116655872311247268",
+        "created_at": "2026-10-31T22:17:40.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T23:17:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116655872311247268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/1227uwu/status…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/1227uwu/status/2116405404720890215",
+              "start": 2,
+              "url": "https://t.co/WeI6KwCRk3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116655872311247268",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116405404720890215",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？ https://t.co/WeI6KwCRk3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116405400157450240"
+          ]
+        },
+        "author_id": "1596794857179459584",
+        "conversation_id": "2116405404720890215",
+        "created_at": "2026-10-31T05:42:24.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:42:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116405404720890215"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QDOMc5DAEP",
+              "end": 28,
+              "expanded_url": "https://x.com/1227uwu/status/2116405404720890215/photo/1",
+              "media_key": "3_2116405400157450240",
+              "start": 5,
+              "url": "https://t.co/QDOMc5DAEP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116405404720890215",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116405400157450240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 28302,
+          "like_count": 82,
+          "quote_count": 9,
+          "reply_count": 51,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "这是人啊 https://t.co/QDOMc5DAEP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116655872311247268",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 317,
+          "like_count": 168,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 358
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T09:15:49.000Z",
+        "description": "轻/轻羽｜bpd｜asd｜友跨｜自伤行为｜精神状态不是很良好｜直fo会查成分选择性回｜仅记录生活｜有需要可以陪你聊天不用钱｜只是按医嘱处方正常服药",
+        "id": "1596794857179459584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116603911524274539",
+        "name": "今天过得还好吗",
+        "pinned_tweet_id": "2060295656242299093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596794857179459584/1775115230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1597873722852970498/Zq1iYwd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 436,
+          "following_count": 150,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 458
+        },
+        "url": "",
+        "username": "1227uwu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

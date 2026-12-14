@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2118601631122248052",
+    "created_at": "2026-11-06T17:51:57.000Z",
+    "display_text_range": [
+      8,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:51:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118763329510629447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2111486056269062145",
+          "start": 0,
+          "username": "n4h8ly"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118763329510629447",
+    "in_reply_to_user_id": "2111486056269062145",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118729554537918670",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@n4h8ly 只剩这个 买了1161还没到"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2118601631122248052",
+        "created_at": "2026-11-06T17:51:57.000Z",
+        "display_text_range": [
+          8,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:51:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118763329510629447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2111486056269062145",
+              "start": 0,
+              "username": "n4h8ly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118763329510629447",
+        "in_reply_to_user_id": "2111486056269062145",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118729554537918670",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@n4h8ly 只剩这个 买了1161还没到"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111486056269062145",
+        "conversation_id": "2118601631122248052",
+        "created_at": "2026-11-06T15:37:44.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118729554537918670"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1881022435795058688",
+              "start": 0,
+              "username": "xioy31949631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118729554537918670",
+        "in_reply_to_user_id": "1881022435795058688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118601631122248052",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xioy31949631 没有别的了吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2118763329510629447",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117832317557481473/CMa-Cn9v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 648,
+          "following_count": 501,
+          "like_count": 177,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 413
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T15:58:01.000Z",
+        "description": "",
+        "id": "2111486056269062145",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118729554537918670",
+        "name": "两人何相似",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111487169521172480/k1XNihn9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 15,
+          "like_count": 104,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "n4h8ly",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

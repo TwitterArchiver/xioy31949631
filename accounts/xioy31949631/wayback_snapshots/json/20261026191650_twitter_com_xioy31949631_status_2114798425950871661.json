@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2114613547187806253",
+    "created_at": "2026-10-26T19:16:50.000Z",
+    "display_text_range": [
+      8,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T20:16:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114798425950871661"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2113861289349206016",
+          "start": 0,
+          "username": "fj0gsp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114798425950871661",
+    "in_reply_to_user_id": "2113861289349206016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114613547187806253",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fj0gsp 一个空壳还要发出来装逼漏个作品一看是大违规😂"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30033,
+        "height": 720,
+        "media_key": "13_2114613434264264704",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114613434264264704/img/2eydcKpTKQNOEBX2.jpg",
+        "public_metrics": {
+          "view_count": 4447
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114613434264264704/vid/avc1/370x270/OSGzxlxGc5e8amgw.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114613434264264704/vid/avc1/494x360/9MP20_wKQ-2ZdY1w.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114613434264264704/vid/avc1/988x720/sM4I8SEY6rz_EVZ7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114613434264264704/pl/mkHozVOLzFD5dDEx.m3u8?v=9ad"
+          }
+        ],
+        "width": 988
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2114613547187806253",
+        "created_at": "2026-10-26T19:16:50.000Z",
+        "display_text_range": [
+          8,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:16:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114798425950871661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2113861289349206016",
+              "start": 0,
+              "username": "fj0gsp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114798425950871661",
+        "in_reply_to_user_id": "2113861289349206016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114613547187806253",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fj0gsp 一个空壳还要发出来装逼漏个作品一看是大违规😂"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114613434264264704"
+          ]
+        },
+        "author_id": "2113861289349206016",
+        "conversation_id": "2114613547187806253",
+        "created_at": "2026-10-26T07:02:11.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:02:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114613547187806253"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vQuIqpvyqq",
+              "end": 52,
+              "expanded_url": "https://x.com/fj0gsp/status/2114613547187806253/video/1",
+              "media_key": "13_2114613434264264704",
+              "start": 29,
+              "url": "https://t.co/vQuIqpvyqq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114613547187806253",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114613434264264704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7188,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 35,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我朋友为什么可以无缘无故给别人快手号搞封号啊这是怎么搞的 https://t.co/vQuIqpvyqq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "努力寻找活着的意义\n12年休学oder",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114798425950871661",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 269,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 301
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T05:13:20.000Z",
+        "description": "",
+        "id": "2113861289349206016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114614277386416526",
+        "name": "悲观",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114613883214176256/OSb4qfdP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 0,
+          "like_count": 17,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 211
+        },
+        "url": "",
+        "username": "fj0gsp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

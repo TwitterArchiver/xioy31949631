@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2117759515173290314",
+    "created_at": "2026-11-04T02:48:11.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T03:48:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117811115661148602"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "3013093352",
+          "start": 0,
+          "username": "yuda5_896"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117811115661148602",
+    "in_reply_to_user_id": "3013093352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117759515173290314",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuda5_896 冰冰冰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2117759515173290314",
+        "created_at": "2026-11-04T02:48:11.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:48:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117811115661148602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "3013093352",
+              "start": 0,
+              "username": "yuda5_896"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117811115661148602",
+        "in_reply_to_user_id": "3013093352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117759515173290314",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuda5_896 冰冰冰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3013093352",
+        "conversation_id": "2117759515173290314",
+        "created_at": "2026-11-03T23:23:09.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T00:23:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117759515173290314"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117759515173290314",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2285,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "以前觉得甲基苯丙胺很难合成，现在看了教学感觉能在厨房里面用大锅炖出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2117811115661148602",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 456,
+          "like_count": 175,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 408
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "似掉的大号@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 5,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda21436",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda21436",
+                "start": 0,
+                "url": "https://t.co/70e7q9jEYf"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "马斯克家",
+        "most_recent_tweet_id": "2117809609566281888",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2116078788098265209",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 193,
+          "like_count": 2302,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 1378
+        },
+        "url": "https://t.co/70e7q9jEYf",
+        "username": "yuda5_896",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

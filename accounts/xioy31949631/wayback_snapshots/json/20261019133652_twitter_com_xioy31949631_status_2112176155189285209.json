@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112175992257277952"
+      ]
+    },
+    "author_id": "1881022435795058688",
+    "conversation_id": "2112176155189285209",
+    "created_at": "2026-10-19T13:36:52.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:36:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112176155189285209"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nNWCOnGWne",
+          "end": 39,
+          "expanded_url": "https://x.com/xioy31949631/status/2112176155189285209/video/1",
+          "media_key": "13_2112175992257277952",
+          "start": 16,
+          "url": "https://t.co/nNWCOnGWne"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112176155189285209",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2112175992257277952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我这第一波好帅吧 我爱上自己了 https://t.co/nNWCOnGWne"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 42866,
+        "height": 720,
+        "media_key": "13_2112175992257277952",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112175992257277952/img/CJjGcT3biH_ne2El.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112175992257277952/vid/avc1/480x270/m1GWiTimxYOj86Va.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112175992257277952/vid/avc1/640x360/ouedLGeCPs2R2jir.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112175992257277952/vid/avc1/1280x720/uss2F3jXcoAZw2X4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112175992257277952/pl/vWRptYmjWe384o6L.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112175992257277952"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "conversation_id": "2112176155189285209",
+        "created_at": "2026-10-19T13:36:52.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:36:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112176155189285209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nNWCOnGWne",
+              "end": 39,
+              "expanded_url": "https://x.com/xioy31949631/status/2112176155189285209/video/1",
+              "media_key": "13_2112175992257277952",
+              "start": 16,
+              "url": "https://t.co/nNWCOnGWne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112176155189285209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112175992257277952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我这第一波好帅吧 我爱上自己了 https://t.co/nNWCOnGWne"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "你好呀我叫小雨\n初三休学在家/双向/精分/od/自伤/喜欢东方project/音游\n只回fo同类 直fo就是喜欢泥 漏掉请私信\n学习药理ing 不提供任何药代\nip北京顺义 线下查无此人\n想加我墙内的私信我就好啦",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "出生2012.7,30",
+        "most_recent_tweet_id": "2112176155189285209",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111865098788802560/LhZQ5MyW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 194,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 215
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

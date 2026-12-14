@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116878409070731264"
+      ]
+    },
+    "author_id": "1881022435795058688",
+    "conversation_id": "2116878422110802387",
+    "created_at": "2026-11-01T13:02:00.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T14:02:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116878422110802387"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/bqWzs9AkPP",
+          "end": 41,
+          "expanded_url": "https://x.com/xioy31949631/status/2116878422110802387/photo/1",
+          "media_key": "3_2116878409070731264",
+          "start": 18,
+          "url": "https://t.co/bqWzs9AkPP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116878422110802387",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116878409070731264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "两个通道已经提交了 睡到出条发推特 https://t.co/bqWzs9AkPP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1230,
+        "media_key": "3_2116878409070731264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCpsoVa4AA_bZk.jpg",
+        "width": 1014
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116878409070731264"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "conversation_id": "2116878422110802387",
+        "created_at": "2026-11-01T13:02:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116878422110802387"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bqWzs9AkPP",
+              "end": 41,
+              "expanded_url": "https://x.com/xioy31949631/status/2116878422110802387/photo/1",
+              "media_key": "3_2116878409070731264",
+              "start": 18,
+              "url": "https://t.co/bqWzs9AkPP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116878422110802387",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116878409070731264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "两个通道已经提交了 睡到出条发推特 https://t.co/bqWzs9AkPP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2116878422110802387",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 413,
+          "following_count": 328,
+          "like_count": 169,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 379
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

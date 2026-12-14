@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2114432577520238929",
+    "created_at": "2026-10-26T19:02:29.000Z",
+    "display_text_range": [
+      12,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T20:02:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114794813568766211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2062422985441738752",
+          "start": 0,
+          "username": "lingyuchu_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114794813568766211",
+    "in_reply_to_user_id": "2062422985441738752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114432577520238929",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lingyuchu_ 愈美不都是25-27吗 橙普60-75"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 650,
+        "media_key": "3_2114432559551827969",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVf5Nc2bUAElw5m.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2114432559543361536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVf5Nc0aIAA9pk3.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1129,
+        "media_key": "3_2114432559556055042",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVf5Nc3b0AIAcZT.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2114432577520238929",
+        "created_at": "2026-10-26T19:02:29.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114794813568766211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2062422985441738752",
+              "start": 0,
+              "username": "lingyuchu_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114794813568766211",
+        "in_reply_to_user_id": "2062422985441738752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114432577520238929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lingyuchu_ 愈美不都是25-27吗 橙普60-75"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114432559551827969",
+            "3_2114432559543361536",
+            "3_2114432559556055042"
+          ]
+        },
+        "author_id": "2062422985441738752",
+        "conversation_id": "2114432577520238929",
+        "created_at": "2026-10-25T19:03:05.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T20:03:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114432577520238929"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lY6z4Hp3aU",
+              "end": 43,
+              "expanded_url": "https://x.com/lingyuchu_/status/2114432577520238929/photo/1",
+              "media_key": "3_2114432559551827969",
+              "start": 20,
+              "url": "https://t.co/lY6z4Hp3aU"
+            },
+            {
+              "display_url": "pic.x.com/lY6z4Hp3aU",
+              "end": 43,
+              "expanded_url": "https://x.com/lingyuchu_/status/2114432577520238929/photo/1",
+              "media_key": "3_2114432559543361536",
+              "start": 20,
+              "url": "https://t.co/lY6z4Hp3aU"
+            },
+            {
+              "display_url": "pic.x.com/lY6z4Hp3aU",
+              "end": 43,
+              "expanded_url": "https://x.com/lingyuchu_/status/2114432577520238929/photo/1",
+              "media_key": "3_2114432559556055042",
+              "start": 20,
+              "url": "https://t.co/lY6z4Hp3aU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114432577520238929",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114432559551827969"
+          },
+          {
+            "media_key": "3_2114432559543361536"
+          },
+          {
+            "media_key": "3_2114432559556055042"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 55461,
+          "like_count": 76,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "被下了我重新发\nym三盒起发，长期出售 https://t.co/lY6z4Hp3aU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "努力寻找活着的意义\n12年休学oder",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114794813568766211",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 339,
+          "following_count": 269,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 299
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-04T06:36:55.000Z",
+        "description": "oder｜双相｜🩸｜💊\n普瑞愈美长期出售💖\n欢迎互fo喵我不太擅长聊天(´-ω-`)\n同类都会回的呵呵🚬爱你们呦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lingyuchu_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lingyuchu_",
+                "start": 0,
+                "url": "https://t.co/vjgeoQ5qaN"
+              }
+            ]
+          }
+        },
+        "id": "2062422985441738752",
+        "is_identity_verified": false,
+        "location": "巨乳岛",
+        "most_recent_tweet_id": "2114743973399212447",
+        "name": "小澪savior（普瑞愈美在售",
+        "pinned_tweet_id": "2113680180233576517",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062422985441738752/1792368380",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113692574175412224/1cwznKTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 27,
+          "like_count": 954,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 771
+        },
+        "url": "https://t.co/vjgeoQ5qaN",
+        "username": "lingyuchu_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

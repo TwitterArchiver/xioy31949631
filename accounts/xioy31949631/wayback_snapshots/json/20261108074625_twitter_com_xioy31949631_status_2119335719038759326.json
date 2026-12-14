@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2119335719038759326",
+    "created_at": "2026-11-08T07:46:25.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:46:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119335719038759326"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "200113501",
+          "start": 3,
+          "username": "leaf3loveu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119335719038759326",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118932869108367396",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @leaf3loveu: 刁迈乎快点滚出来给我发两斤普瑞巴林"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2119335719038759326",
+        "created_at": "2026-11-08T07:46:25.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:46:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119335719038759326"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "200113501",
+              "start": 3,
+              "username": "leaf3loveu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119335719038759326",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118932869108367396",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @leaf3loveu: 刁迈乎快点滚出来给我发两斤普瑞巴林"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "200113501",
+        "conversation_id": "2118932869108367396",
+        "created_at": "2026-11-07T05:05:38.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T06:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118932869108367396"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118932869108367396",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 7111,
+          "like_count": 188,
+          "quote_count": 6,
+          "reply_count": 14,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "刁迈乎快点滚出来给我发两斤普瑞巴林"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2119335719038759326",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117832317557481473/CMa-Cn9v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 659,
+          "following_count": 511,
+          "like_count": 176,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 418
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-10-08T13:44:33.000Z",
+        "description": "我该用几行字才能写尽我一生的痛楚\n\n防炸@leaf5loveu\n\n查成分互fo，只fo同类\n\n情绪不稳定，我讨厌人不需要理由。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 20,
+                "username": "leaf5loveu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/leaf5loveu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/leaf5loveu",
+                "start": 0,
+                "url": "https://t.co/BhN2KkPpNg"
+              }
+            ]
+          }
+        },
+        "id": "200113501",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119332921282834598",
+        "name": "叶子大帝四世",
+        "pinned_tweet_id": "2117932656826740827",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117521474550636544/KiDhxQ9K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 684,
+          "following_count": 639,
+          "like_count": 2696,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1963
+        },
+        "url": "https://t.co/BhN2KkPpNg",
+        "username": "leaf3loveu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

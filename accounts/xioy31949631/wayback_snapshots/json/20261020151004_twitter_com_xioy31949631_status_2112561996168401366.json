@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2112561996168401366",
+    "created_at": "2026-10-20T15:10:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T16:10:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112561996168401366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1805978078914723840",
+          "start": 3,
+          "username": "DogDie_three"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112561996168401366",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112514958487589052",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DogDie_three: 333fo🎉我感覺這個很值得紀念好叭\n抽奖来辽，刚好我可能再也不会吃pr了……\n一等奖：pr原粉10g\n二等奖：pr原粉6g\n三等奖：蜜雪冰冰柠檬水 三份\n参与方式🎥关注 转帖 评论\n10.25 12:00开奖\n反正就是我好喜歡妳們呀 htt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1242,
+        "media_key": "3_2112514951843807232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEpJ_daAAAldZH.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2112561996168401366",
+        "created_at": "2026-10-20T15:10:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:10:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112561996168401366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1805978078914723840",
+              "start": 3,
+              "username": "DogDie_three"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112561996168401366",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112514958487589052",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DogDie_three: 333fo🎉我感覺這個很值得紀念好叭\n抽奖来辽，刚好我可能再也不会吃pr了……\n一等奖：pr原粉10g\n二等奖：pr原粉6g\n三等奖：蜜雪冰冰柠檬水 三份\n参与方式🎥关注 转帖 评论\n10.25 12:00开奖\n反正就是我好喜歡妳們呀 htt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112514951843807232"
+          ]
+        },
+        "author_id": "1805978078914723840",
+        "conversation_id": "2112514958487589052",
+        "created_at": "2026-10-20T12:03:09.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:03:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112514958487589052"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s4ZrM8HVlD",
+              "end": 141,
+              "expanded_url": "https://x.com/DogDie_three/status/2112514958487589052/photo/1",
+              "media_key": "3_2112514951843807232",
+              "start": 118,
+              "url": "https://t.co/s4ZrM8HVlD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112514958487589052",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112514951843807232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 762,
+          "like_count": 35,
+          "quote_count": 1,
+          "reply_count": 26,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "333fo🎉我感覺這個很值得紀念好叭\n抽奖来辽，刚好我可能再也不会吃pr了……\n一等奖：pr原粉10g\n二等奖：pr原粉6g\n三等奖：蜜雪冰冰柠檬水 三份\n参与方式🎥关注 转帖 评论\n10.25 12:00开奖\n反正就是我好喜歡妳們呀 https://t.co/s4ZrM8HVlD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "你好呀我叫小雨\n初三休学在家/双向/精分/od/自伤/喜欢东方project/音游\n只回fo同类 直fo就是喜欢泥 漏掉请私信\n学习药理ing 不提供任何药代\nip北京顺义 线下查无此人\n想加我墙内的私信我就好啦",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "出生2012.7,30",
+        "most_recent_tweet_id": "2112561996168401366",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111865098788802560/LhZQ5MyW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 196,
+          "like_count": 152,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 239
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T14:55:14.000Z",
+        "description": "給我煙，給我藥\n💊 🩸 🎨｜同類互fo",
+        "id": "1805978078914723840",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2112560598844395785",
+        "name": "咽下我的衣冠冢",
+        "pinned_tweet_id": "2105737700783579271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805978078914723840/1719413972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805978249018920960/rE6iae4O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 325,
+          "like_count": 3723,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1223
+        },
+        "url": "",
+        "username": "DogDie_three",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

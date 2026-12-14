@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2117378966734737656",
+    "created_at": "2026-11-02T22:10:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T23:10:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117378966734737656"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1932018130731311105",
+          "start": 3,
+          "username": "IkTio85598"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117378966734737656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105888363735851218",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IkTio85598: HI 我是晴天 06年 刚玩推特不久 可不可以帮帮我多和我互动？看到帮我转转的人会发财🥺💕家养小狗 平时在乡下帮忙干活在农村居住 我只喜欢小药片酗酒结果被赶出家门求生 我会看主页回fo 喜欢同类和碎碎念有意思的人 如果可以请帮助我全绿陪聊66/1…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1748,
+        "media_key": "3_2105888354575532032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmeTQ8bQAAMEF1.jpg",
+        "width": 972
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105888354579730432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmeTQ9bUAAmwrr.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2117378966734737656",
+        "created_at": "2026-11-02T22:10:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T23:10:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117378966734737656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1932018130731311105",
+              "start": 3,
+              "username": "IkTio85598"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117378966734737656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105888363735851218",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IkTio85598: HI 我是晴天 06年 刚玩推特不久 可不可以帮帮我多和我互动？看到帮我转转的人会发财🥺💕家养小狗 平时在乡下帮忙干活在农村居住 我只喜欢小药片酗酒结果被赶出家门求生 我会看主页回fo 喜欢同类和碎碎念有意思的人 如果可以请帮助我全绿陪聊66/1…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105888354575532032",
+            "3_2105888354579730432"
+          ]
+        },
+        "author_id": "1932018130731311105",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2105888363735851218",
+        "created_at": "2026-10-02T05:11:26.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T06:11:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105888363735851218"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 145,
+              "start": 142,
+              "tag": "门槛"
+            },
+            {
+              "end": 149,
+              "start": 146,
+              "tag": "全绿"
+            },
+            {
+              "end": 153,
+              "start": 150,
+              "tag": "陪聊"
+            },
+            {
+              "end": 158,
+              "start": 154,
+              "tag": "门槛妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PI8gQjrtNU",
+              "end": 182,
+              "expanded_url": "https://x.com/IkTio85598/status/2105888363735851218/photo/1",
+              "media_key": "3_2105888354575532032",
+              "start": 159,
+              "url": "https://t.co/PI8gQjrtNU"
+            },
+            {
+              "display_url": "pic.x.com/PI8gQjrtNU",
+              "end": 182,
+              "expanded_url": "https://x.com/IkTio85598/status/2105888363735851218/photo/1",
+              "media_key": "3_2105888354579730432",
+              "start": 159,
+              "url": "https://t.co/PI8gQjrtNU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105888363735851218",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105888354575532032"
+          },
+          {
+            "media_key": "3_2105888354579730432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 9235,
+          "like_count": 67,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "HI 我是晴天 06年 刚玩推特不久 可不可以帮帮我多和我互动？看到帮我转转的人会发财🥺💕家养小狗 平时在乡下帮忙干活在农村居住 我只喜欢小药片酗酒结果被赶出家门求生 我会看主页回fo 喜欢同类和碎碎念有意思的人 如果可以请帮助我全绿陪聊66/166/256/520感谢！！！www #门槛 #全绿 #陪聊 #门槛妹 https://t.co/PI8gQjrtNU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2117378966734737656",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 502,
+          "following_count": 395,
+          "like_count": 172,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 395
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:13:21.000Z",
+        "description": "你好 这里是晴天 门槛166/256/520我很需要钱 请帮助我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pome.vip/aa391188cb",
+                "end": 23,
+                "expanded_url": "https://www.pome.vip/aa391188cb",
+                "start": 0,
+                "url": "https://t.co/4AaWowk7GW"
+              }
+            ]
+          }
+        },
+        "id": "1932018130731311105",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117241691338059928",
+        "name": "晴天",
+        "pinned_tweet_id": "2105888363735851218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932018130731311105/1792731343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932018286084145152/uiHuBQmB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 53,
+          "like_count": 619,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 454
+        },
+        "url": "https://t.co/4AaWowk7GW",
+        "username": "IkTio85598",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

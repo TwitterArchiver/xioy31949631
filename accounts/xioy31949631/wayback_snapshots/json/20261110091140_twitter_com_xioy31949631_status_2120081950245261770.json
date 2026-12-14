@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2120081950245261770",
+    "created_at": "2026-11-10T09:11:40.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T10:11:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120081950245261770"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yingzypk/statu…",
+          "end": 103,
+          "expanded_url": "https://twitter.com/yingzypk/status/2120071308398690307",
+          "start": 80,
+          "url": "https://t.co/M4KQU5DjEm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120081950245261770",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120071308398690307",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "直率一点叫滥用，含蓄一点叫偶滴，乡土一点叫嗑药，可爱一点叫oo，普通一点叫od，老外一点叫overdose，放荡一点叫吸毒，科学一点叫药物过量，风趣一点叫上劲 https://t.co/M4KQU5DjEm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2120081950245261770",
+        "created_at": "2026-11-10T09:11:40.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:11:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120081950245261770"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yingzypk/statu…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/yingzypk/status/2120071308398690307",
+              "start": 80,
+              "url": "https://t.co/M4KQU5DjEm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120081950245261770",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120071308398690307",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "直率一点叫滥用，含蓄一点叫偶滴，乡土一点叫嗑药，可爱一点叫oo，普通一点叫od，老外一点叫overdose，放荡一点叫吸毒，科学一点叫药物过量，风趣一点叫上劲 https://t.co/M4KQU5DjEm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104344340684562432",
+        "conversation_id": "2120071308398690307",
+        "created_at": "2026-11-10T08:29:23.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:29:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120071308398690307"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AmeYukiiiiii/s…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/AmeYukiiiiii/status/2119976349276512472",
+              "start": 80,
+              "url": "https://t.co/v5HM2CYrNx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120071308398690307",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119976349276512472",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "直率一点叫滥用，含蓄一点叫偶滴，乡土一点叫嗑药，可爱一点叫oo，普通一点叫od，老外一点叫overdose，放荡一点叫吸毒，科学一点叫药物过量，风趣一点叫上劲 https://t.co/v5HM2CYrNx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2120081950245261770",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119873408762572800/uS2v3UyB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 554,
+          "like_count": 176,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 427
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-27T22:57:48.000Z",
+        "description": "只是一只刺猬🦔\n | infp | 身心女 | 重郁重焦 | 💊  🚬 🍺 | udg | 重型 | 极端嗓 | 中西部情绪 | 希望和所有人成为朋友 | 点开私信解锁更多喵！🦔",
+        "id": "2104344340684562432",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2120071308398690307",
+        "name": "一只刺猬8964（和她互fo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104344340684562432/1793709679",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115701602086752256/AcZu0OnJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 106,
+          "like_count": 2254,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 368
+        },
+        "url": "",
+        "username": "yingzypk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116903963798941698"
+      ],
+      "media_source_tweet_id": [
+        "2116903972678283767"
+      ]
+    },
+    "author_id": "1881022435795058688",
+    "conversation_id": "2117194431837466805",
+    "created_at": "2026-11-02T09:57:42.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T10:57:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117194431837466805"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1797143402347479040",
+          "start": 3,
+          "username": "reisenuinab4"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SPnXyOc9rb",
+          "end": 41,
+          "expanded_url": "https://x.com/reisenuinab4/status/2116903972678283767/photo/1",
+          "media_key": "3_2116903963798941698",
+          "start": 18,
+          "url": "https://t.co/SPnXyOc9rb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117194431837466805",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2116903963798941698"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116903972678283767",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @reisenuinab4: https://t.co/SPnXyOc9rb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 667,
+        "media_key": "3_2116903963798941698",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDA8HHaMAIAnVp.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116903963798941698"
+          ],
+          "media_source_tweet_id": [
+            "2116903972678283767"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "conversation_id": "2117194431837466805",
+        "created_at": "2026-11-02T09:57:42.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:57:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117194431837466805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1797143402347479040",
+              "start": 3,
+              "username": "reisenuinab4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SPnXyOc9rb",
+              "end": 41,
+              "expanded_url": "https://x.com/reisenuinab4/status/2116903972678283767/photo/1",
+              "media_key": "3_2116903963798941698",
+              "start": 18,
+              "url": "https://t.co/SPnXyOc9rb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117194431837466805",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116903963798941698"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116903972678283767",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @reisenuinab4: https://t.co/SPnXyOc9rb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116903963798941698"
+          ]
+        },
+        "author_id": "1797143402347479040",
+        "conversation_id": "2116903972678283767",
+        "created_at": "2026-11-01T14:43:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:43:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116903972678283767"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SPnXyOc9rb",
+              "end": 23,
+              "expanded_url": "https://x.com/reisenuinab4/status/2116903972678283767/photo/1",
+              "media_key": "3_2116903963798941698",
+              "start": 0,
+              "url": "https://t.co/SPnXyOc9rb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116903972678283767",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116903963798941698"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1553,
+          "like_count": 62,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/SPnXyOc9rb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2117194431837466805",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 367,
+          "like_count": 169,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 389
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-02T05:49:33.000Z",
+        "description": "call me 優曇華。如果你想吃平壤槟榔，我会随时在永远亭等你。\n我推：佐藤日向",
+        "id": "1797143402347479040",
+        "is_identity_verified": false,
+        "location": "红金路102号",
+        "most_recent_tweet_id": "2117189155994444266",
+        "name": "优昙华U·1n4bA(💊代)",
+        "pinned_tweet_id": "2116834485765562797",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797143402347479040/1793438706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116459221567057920/uKShKrcr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 986,
+          "following_count": 952,
+          "like_count": 10219,
+          "listed_count": 3,
+          "media_count": 500,
+          "tweet_count": 3154
+        },
+        "url": "",
+        "username": "reisenuinab4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

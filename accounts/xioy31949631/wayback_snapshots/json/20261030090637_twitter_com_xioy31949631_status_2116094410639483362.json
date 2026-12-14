@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2116094410639483362",
+    "created_at": "2026-10-30T09:06:37.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T10:06:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116094410639483362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1561806114274287616",
+          "start": 3,
+          "username": "crossyangshe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116094410639483362",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116093559342563489",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @crossyangshe: 🎉1000fo纪念🎉\n抽份奖，AZ没有钱给你们了，只能把身边的东西送给你们了，因为电脑很久之前卖掉了所以键盘鼠标没有用了，鼠标那个转接器找不到了如果AZ找了可以另外再抽一份˵&gt;ㅿ&lt;˵\n一等奖：青轴键盘一份\n二等奖：兔兔一只\n三等奖：迷迭香徽章…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2116093412906860544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3fv1vbgAA4a21.jpg",
+        "width": 1260
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2116093428480282624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3fwvwbEAAdKe4.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116093477725638656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3fznNbkAAQtCV.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116093517089177600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3f152bgAAurnf.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2116094410639483362",
+        "created_at": "2026-10-30T09:06:37.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:06:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116094410639483362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1561806114274287616",
+              "start": 3,
+              "username": "crossyangshe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116094410639483362",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116093559342563489",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @crossyangshe: 🎉1000fo纪念🎉\n抽份奖，AZ没有钱给你们了，只能把身边的东西送给你们了，因为电脑很久之前卖掉了所以键盘鼠标没有用了，鼠标那个转接器找不到了如果AZ找了可以另外再抽一份˵&gt;ㅿ&lt;˵\n一等奖：青轴键盘一份\n二等奖：兔兔一只\n三等奖：迷迭香徽章…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116093412906860544",
+            "3_2116093428480282624",
+            "3_2116093477725638656",
+            "3_2116093517089177600"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "conversation_id": "2116093559342563489",
+        "created_at": "2026-10-30T09:03:14.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:03:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116093559342563489"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rZQx6cSK1W",
+              "end": 172,
+              "expanded_url": "https://x.com/crossyangshe/status/2116093559342563489/photo/1",
+              "media_key": "3_2116093412906860544",
+              "start": 149,
+              "url": "https://t.co/rZQx6cSK1W"
+            },
+            {
+              "display_url": "pic.x.com/rZQx6cSK1W",
+              "end": 172,
+              "expanded_url": "https://x.com/crossyangshe/status/2116093559342563489/photo/1",
+              "media_key": "3_2116093428480282624",
+              "start": 149,
+              "url": "https://t.co/rZQx6cSK1W"
+            },
+            {
+              "display_url": "pic.x.com/rZQx6cSK1W",
+              "end": 172,
+              "expanded_url": "https://x.com/crossyangshe/status/2116093559342563489/photo/1",
+              "media_key": "3_2116093477725638656",
+              "start": 149,
+              "url": "https://t.co/rZQx6cSK1W"
+            },
+            {
+              "display_url": "pic.x.com/rZQx6cSK1W",
+              "end": 172,
+              "expanded_url": "https://x.com/crossyangshe/status/2116093559342563489/photo/1",
+              "media_key": "3_2116093517089177600",
+              "start": 149,
+              "url": "https://t.co/rZQx6cSK1W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116093559342563489",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116093412906860544"
+          },
+          {
+            "media_key": "3_2116093428480282624"
+          },
+          {
+            "media_key": "3_2116093477725638656"
+          },
+          {
+            "media_key": "3_2116093517089177600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 15,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "🎉1000fo纪念🎉\n抽份奖，AZ没有钱给你们了，只能把身边的东西送给你们了，因为电脑很久之前卖掉了所以键盘鼠标没有用了，鼠标那个转接器找不到了如果AZ找了可以另外再抽一份˵&gt;ㅿ&lt;˵\n一等奖：青轴键盘一份\n二等奖：兔兔一只\n三等奖：迷迭香徽章一个\n邮费自付\n转发关注加评论，下个月开！ https://t.co/rZQx6cSK1W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116094410639483362",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 394,
+          "following_count": 310,
+          "like_count": 166,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 339
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2116094222239772997",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116081757334474958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1043,
+          "following_count": 907,
+          "like_count": 8357,
+          "listed_count": 2,
+          "media_count": 309,
+          "tweet_count": 2214
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2109019855928381511",
+    "created_at": "2026-10-18T06:06:38.000Z",
+    "display_text_range": [
+      31,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T07:06:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111700462911238626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2036966352460918784",
+          "start": 0,
+          "username": "aeroayame"
+        },
+        {
+          "end": 20,
+          "id": "1978428582100938752",
+          "start": 11,
+          "username": "q1anzhuo"
+        },
+        {
+          "end": 30,
+          "id": "1852135214795100164",
+          "start": 21,
+          "username": "ayameeii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111700462911238626",
+    "in_reply_to_user_id": "2036966352460918784",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109019855928381511",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aeroayame @q1anzhuo @ayameeii 蹲蹲唔。"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [ayameeii].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "ayameeii",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "ayameeii"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1109,
+        "media_key": "3_2109019822319431680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUS-WrWbcAA6fQe.jpg",
+        "width": 1109
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109019828011089921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUS-XAjbQAEw9NJ.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109019838501040129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUS-XnobMAE6iHi.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4095,
+        "media_key": "3_2109019847787220992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUS-YKObEAAd-jR.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2109019855928381511",
+        "created_at": "2026-10-18T06:06:38.000Z",
+        "display_text_range": [
+          31,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:06:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111700462911238626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2036966352460918784",
+              "start": 0,
+              "username": "aeroayame"
+            },
+            {
+              "end": 20,
+              "id": "1978428582100938752",
+              "start": 11,
+              "username": "q1anzhuo"
+            },
+            {
+              "end": 30,
+              "id": "1852135214795100164",
+              "start": 21,
+              "username": "ayameeii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111700462911238626",
+        "in_reply_to_user_id": "2036966352460918784",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109019855928381511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aeroayame @q1anzhuo @ayameeii 蹲蹲唔。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109019822319431680",
+            "3_2109019828011089921",
+            "3_2109019838501040129",
+            "3_2109019847787220992"
+          ]
+        },
+        "author_id": "2036966352460918784",
+        "conversation_id": "2109019855928381511",
+        "created_at": "2026-10-10T20:34:52.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T21:34:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109019855928381511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 26,
+              "id": "1852135214795100164",
+              "start": 17,
+              "username": "ayameeii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7kuQG6fEh9",
+              "end": 180,
+              "expanded_url": "https://x.com/aeroayame/status/2109019855928381511/photo/1",
+              "media_key": "3_2109019822319431680",
+              "start": 157,
+              "url": "https://t.co/7kuQG6fEh9"
+            },
+            {
+              "display_url": "pic.x.com/7kuQG6fEh9",
+              "end": 180,
+              "expanded_url": "https://x.com/aeroayame/status/2109019855928381511/photo/1",
+              "media_key": "3_2109019828011089921",
+              "start": 157,
+              "url": "https://t.co/7kuQG6fEh9"
+            },
+            {
+              "display_url": "pic.x.com/7kuQG6fEh9",
+              "end": 180,
+              "expanded_url": "https://x.com/aeroayame/status/2109019855928381511/photo/1",
+              "media_key": "3_2109019838501040129",
+              "start": 157,
+              "url": "https://t.co/7kuQG6fEh9"
+            },
+            {
+              "display_url": "pic.x.com/7kuQG6fEh9",
+              "end": 180,
+              "expanded_url": "https://x.com/aeroayame/status/2109019855928381511/photo/1",
+              "media_key": "3_2109019847787220992",
+              "start": 157,
+              "url": "https://t.co/7kuQG6fEh9"
+            },
+            {
+              "display_url": "x.com/ivioltmp/statu…",
+              "end": 204,
+              "expanded_url": "https://twitter.com/ivioltmp/status/2109015395172819099",
+              "start": 181,
+              "url": "https://t.co/W5D5s0oKNY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109019855928381511",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109019822319431680"
+          },
+          {
+            "media_key": "3_2109019828011089921"
+          },
+          {
+            "media_key": "3_2109019838501040129"
+          },
+          {
+            "media_key": "3_2109019847787220992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3038,
+          "like_count": 95,
+          "quote_count": 1,
+          "reply_count": 72,
+          "retweet_count": 73
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109015395172819099",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "买药找他！另外宣传一下我自己 前世@ayameeii 不知道为什么被封了。。。求前世互fo回来。。 平时会发点cos 很好说话 不良嗜好的小女孩欢迎来玩（呜我号被封了你们是不是都不认识我了）求求赞助关注\n百鬼绫目单推人\n转发关注评论抽奖\n一等奖3盒盐野义\n二等奖一盒\n三等奖10r口令 三个三等奖 10.20开奖 https://t.co/7kuQG6fEh9 https://t.co/W5D5s0oKNY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "你好呀我叫小雨\n初三休学在家/双向/精分/od/自伤/喜欢东方project\n只回fo同类 直fo就是喜欢泥， 没回在睡觉或者飞升阿片星球了\n学习药理ing\nip北京顺义 线下查无此人\n想加我墙内的私信我就好啦",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "出生2012.7,30",
+        "most_recent_tweet_id": "2111700462911238626",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111354838369898496/hbRG9QeY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 164,
+          "like_count": 145,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 182
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-26T00:40:14.000Z",
+        "description": "我叫绫绫 被封的大号@ayameeii",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "ayameeii"
+              }
+            ]
+          }
+        },
+        "id": "2036966352460918784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111126513143963794",
+        "name": "in",
+        "pinned_tweet_id": "2111120603726205392",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2036966352460918784/1791663887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036966827264442368/3gFVefeV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205,
+          "following_count": 47,
+          "like_count": 39,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 34
+        },
+        "url": "",
+        "username": "aeroayame",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "这里什么都没有，只有一个精神病，一个呆傻的孩子",
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "21世纪杀人网络",
+        "most_recent_tweet_id": "2111577338261750137",
+        "name": "翻越比利牛斯山8964",
+        "pinned_tweet_id": "2108061465764868395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081159168669745152/4Iw5I1TY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 348,
+          "following_count": 699,
+          "like_count": 9769,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 1252
+        },
+        "url": "",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

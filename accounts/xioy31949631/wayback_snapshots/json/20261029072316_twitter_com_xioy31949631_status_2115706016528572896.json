@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115705982789533696",
+        "3_2115705982827302912",
+        "3_2115705982789574656",
+        "3_2115705982793736192"
+      ]
+    },
+    "author_id": "1881022435795058688",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115706016528572896",
+    "created_at": "2026-10-29T07:23:16.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T08:23:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115706016528572896"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/0Km8G7zWyU",
+          "end": 27,
+          "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+          "media_key": "3_2115705982789533696",
+          "start": 4,
+          "url": "https://t.co/0Km8G7zWyU"
+        },
+        {
+          "display_url": "pic.x.com/0Km8G7zWyU",
+          "end": 27,
+          "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+          "media_key": "3_2115705982827302912",
+          "start": 4,
+          "url": "https://t.co/0Km8G7zWyU"
+        },
+        {
+          "display_url": "pic.x.com/0Km8G7zWyU",
+          "end": 27,
+          "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+          "media_key": "3_2115705982789574656",
+          "start": 4,
+          "url": "https://t.co/0Km8G7zWyU"
+        },
+        {
+          "display_url": "pic.x.com/0Km8G7zWyU",
+          "end": 27,
+          "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+          "media_key": "3_2115705982793736192",
+          "start": 4,
+          "url": "https://t.co/0Km8G7zWyU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115706016528572896",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115705982789533696"
+      },
+      {
+        "media_key": "3_2115705982827302912"
+      },
+      {
+        "media_key": "3_2115705982789574656"
+      },
+      {
+        "media_key": "3_2115705982793736192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "记录！ https://t.co/0Km8G7zWyU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2115705982789533696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx_YcFWwAAI-Jt.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115705982827302912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx_YcOXEAAxiA0.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2115705982789574656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx_YcFXYAAnOo6.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115705982793736192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx_YcGW4AAwHZi.jpg",
+        "width": 1153
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115705982789533696",
+            "3_2115705982827302912",
+            "3_2115705982789574656",
+            "3_2115705982793736192"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115706016528572896",
+        "created_at": "2026-10-29T07:23:16.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115706016528572896"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0Km8G7zWyU",
+              "end": 27,
+              "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+              "media_key": "3_2115705982789533696",
+              "start": 4,
+              "url": "https://t.co/0Km8G7zWyU"
+            },
+            {
+              "display_url": "pic.x.com/0Km8G7zWyU",
+              "end": 27,
+              "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+              "media_key": "3_2115705982827302912",
+              "start": 4,
+              "url": "https://t.co/0Km8G7zWyU"
+            },
+            {
+              "display_url": "pic.x.com/0Km8G7zWyU",
+              "end": 27,
+              "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+              "media_key": "3_2115705982789574656",
+              "start": 4,
+              "url": "https://t.co/0Km8G7zWyU"
+            },
+            {
+              "display_url": "pic.x.com/0Km8G7zWyU",
+              "end": 27,
+              "expanded_url": "https://x.com/xioy31949631/status/2115706016528572896/photo/1",
+              "media_key": "3_2115705982793736192",
+              "start": 4,
+              "url": "https://t.co/0Km8G7zWyU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115706016528572896",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115705982789533696"
+          },
+          {
+            "media_key": "3_2115705982827302912"
+          },
+          {
+            "media_key": "3_2115705982789574656"
+          },
+          {
+            "media_key": "3_2115705982793736192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "记录！ https://t.co/0Km8G7zWyU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115706016528572896",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 301,
+          "like_count": 162,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 326
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

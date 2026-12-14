@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116095322355056641"
+      ]
+    },
+    "author_id": "1881022435795058688",
+    "conversation_id": "2115857604081832121",
+    "created_at": "2026-10-30T09:10:18.000Z",
+    "display_text_range": [
+      25,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T10:10:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116095339312853365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2040814173794250752",
+          "start": 0,
+          "username": "sbcnm8964"
+        },
+        {
+          "end": 24,
+          "id": "1561806114274287616",
+          "start": 11,
+          "username": "crossyangshe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Haoz76AAQ5",
+          "end": 141,
+          "expanded_url": "https://x.com/xioy31949631/status/2116095339312853365/photo/1",
+          "media_key": "3_2116095322355056641",
+          "start": 118,
+          "url": "https://t.co/Haoz76AAQ5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116095339312853365",
+    "in_reply_to_user_id": "2040814173794250752",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116095322355056641"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115857778355109980",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sbcnm8964 @crossyangshe 你苹果几就这么装逼啊这么看不起别人 我14岁生日礼物北京一套房不知道你这个人打工一辈子加上你父母给别人当狗能不能付的起我的首付呢？少在外网逼比 我13岁手握200万的时候也没你这么狂啊 https://t.co/Haoz76AAQ5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116095322355056641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3he-_WwAEupQm.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116095322355056641"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "conversation_id": "2115857604081832121",
+        "created_at": "2026-10-30T09:10:18.000Z",
+        "display_text_range": [
+          25,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:10:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116095339312853365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2040814173794250752",
+              "start": 0,
+              "username": "sbcnm8964"
+            },
+            {
+              "end": 24,
+              "id": "1561806114274287616",
+              "start": 11,
+              "username": "crossyangshe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Haoz76AAQ5",
+              "end": 141,
+              "expanded_url": "https://x.com/xioy31949631/status/2116095339312853365/photo/1",
+              "media_key": "3_2116095322355056641",
+              "start": 118,
+              "url": "https://t.co/Haoz76AAQ5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116095339312853365",
+        "in_reply_to_user_id": "2040814173794250752",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116095322355056641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115857778355109980",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sbcnm8964 @crossyangshe 你苹果几就这么装逼啊这么看不起别人 我14岁生日礼物北京一套房不知道你这个人打工一辈子加上你父母给别人当狗能不能付的起我的首付呢？少在外网逼比 我13岁手握200万的时候也没你这么狂啊 https://t.co/Haoz76AAQ5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040814173794250752",
+        "conversation_id": "2115857604081832121",
+        "created_at": "2026-10-29T17:26:19.000Z",
+        "display_text_range": [
+          14,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:26:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115857778355109980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1561806114274287616",
+              "start": 0,
+              "username": "crossyangshe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115857778355109980",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 260,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115857604081832121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crossyangshe 原来是安卓翻墙狗 我说怎么说个话都说不明白 还他妈玻璃心🤣👍"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116095339312853365",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 394,
+          "following_count": 310,
+          "like_count": 166,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 340
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-05T15:30:04.000Z",
+        "description": "我将无我 不负人民",
+        "id": "2040814173794250752",
+        "is_identity_verified": false,
+        "location": "俄勒冈",
+        "most_recent_tweet_id": "2116000476571521447",
+        "name": "和意啊",
+        "pinned_tweet_id": "2115938867312554424",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108106283002056705/K78yXPZl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 60,
+          "like_count": 418,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 272
+        },
+        "url": "",
+        "username": "sbcnm8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2116094222239772997",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116081757334474958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1043,
+          "following_count": 907,
+          "like_count": 8357,
+          "listed_count": 2,
+          "media_count": 309,
+          "tweet_count": 2214
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2120023768638869809",
+    "created_at": "2026-11-10T18:01:14.000Z",
+    "display_text_range": [
+      12,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T19:01:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120215217623740462"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2115363423710261248",
+          "start": 0,
+          "username": "AmouranOxO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120215217623740462",
+    "in_reply_to_user_id": "2115363423710261248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120023768638869809",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmouranOxO 作为xuy11级灯牌 但是这种内容真不适合往墙外发 被喷是正常的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2120023757968572416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvWYCEbAAAY6YQ.jpg",
+        "width": 1920
+      },
+      {
+        "height": 942,
+        "media_key": "3_2120023757918289920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvWYB4bwAAYxOM.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2120023768638869809",
+        "created_at": "2026-11-10T18:01:14.000Z",
+        "display_text_range": [
+          12,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:01:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120215217623740462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2115363423710261248",
+              "start": 0,
+              "username": "AmouranOxO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120215217623740462",
+        "in_reply_to_user_id": "2115363423710261248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120023768638869809",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmouranOxO 作为xuy11级灯牌 但是这种内容真不适合往墙外发 被喷是正常的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120023757968572416",
+            "3_2120023757918289920"
+          ]
+        },
+        "author_id": "2115363423710261248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120023768638869809",
+        "created_at": "2026-11-10T05:20:29.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T06:20:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120023768638869809"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gPZDadJq6I",
+              "end": 56,
+              "expanded_url": "https://x.com/AmouranOxO/status/2120023768638869809/photo/1",
+              "media_key": "3_2120023757968572416",
+              "start": 33,
+              "url": "https://t.co/gPZDadJq6I"
+            },
+            {
+              "display_url": "pic.x.com/gPZDadJq6I",
+              "end": 56,
+              "expanded_url": "https://x.com/AmouranOxO/status/2120023768638869809/photo/1",
+              "media_key": "3_2120023757918289920",
+              "start": 33,
+              "url": "https://t.co/gPZDadJq6I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120023768638869809",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120023757968572416"
+          },
+          {
+            "media_key": "3_2120023757918289920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9644,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "2026年11月10号下午13：18分我女神xuy登顶国服第一了 https://t.co/gPZDadJq6I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2120215217623740462",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119873408762572800/uS2v3UyB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 708,
+          "following_count": 559,
+          "like_count": 175,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 432
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T08:43:08.000Z",
+        "description": "日记本📓想到什么就说什么",
+        "id": "2115363423710261248",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2120172144240054467",
+        "name": "不过尔尔",
+        "pinned_tweet_id": "2119079533680943127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115363423710261248/1793243183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119247732603056128/Mw6J8dCF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 6,
+          "like_count": 102,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 345
+        },
+        "url": "",
+        "username": "AmouranOxO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

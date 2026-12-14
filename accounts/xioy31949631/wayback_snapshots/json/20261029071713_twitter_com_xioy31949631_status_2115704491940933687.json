@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2115634740791505240",
+    "created_at": "2026-10-29T07:17:13.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T08:17:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115704491940933687"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1655831175175319552",
+          "start": 0,
+          "username": "freya54369"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115704491940933687",
+    "in_reply_to_user_id": "1655831175175319552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115687484084322512",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@freya54369 骗子你妈死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2115634740791505240",
+        "created_at": "2026-10-29T07:17:13.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:17:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115704491940933687"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1655831175175319552",
+              "start": 0,
+              "username": "freya54369"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115704491940933687",
+        "in_reply_to_user_id": "1655831175175319552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115687484084322512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@freya54369 骗子你妈死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1655831175175319552",
+        "conversation_id": "2115634740791505240",
+        "created_at": "2026-10-29T06:09:38.000Z",
+        "display_text_range": [
+          14,
+          190
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T07:09:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115687484084322512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1881022435795058688",
+              "start": 0,
+              "username": "xioy31949631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115687484084322512",
+        "in_reply_to_user_id": "1881022435795058688",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115634740791505240",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xioy31949631 Just got mine  yesterday from @ jettmart on Telegram. Delivery was quicker than I expected, and everything was packaged discreetly lol it was actually worth it not going to lie"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115704491940933687",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 292,
+          "like_count": 162,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 325
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-09T07:05:06.000Z",
+        "description": "",
+        "id": "1655831175175319552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115687894438617371",
+        "name": "kat freya",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1655831175175319552/1792751286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113803513788608512/SSUVOr_S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 250,
+          "like_count": 1287,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1276
+        },
+        "url": "",
+        "username": "freya54369",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

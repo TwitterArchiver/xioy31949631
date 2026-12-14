@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2116859514314264759",
+    "created_at": "2026-11-01T12:17:01.000Z",
+    "display_text_range": [
+      11,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T13:17:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116867104364531983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2109664797616922624",
+          "start": 0,
+          "username": "konakoaaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116867104364531983",
+    "in_reply_to_user_id": "2109664797616922624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116863417449644439",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@konakoaaa 他说的就是我 我好想笑"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2116859514314264759",
+        "created_at": "2026-11-01T12:17:01.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:17:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116867104364531983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2109664797616922624",
+              "start": 0,
+              "username": "konakoaaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116867104364531983",
+        "in_reply_to_user_id": "2109664797616922624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116863417449644439",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@konakoaaa 他说的就是我 我好想笑"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109664797616922624",
+        "conversation_id": "2116859514314264759",
+        "created_at": "2026-11-01T12:02:22.000Z",
+        "display_text_range": [
+          14,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:02:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116863417449644439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1881022435795058688",
+              "start": 0,
+              "username": "xioy31949631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116863417449644439",
+        "in_reply_to_user_id": "1881022435795058688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116859514314264759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xioy31949631 devil这双眼睛到底看了多远"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2116867104364531983",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 412,
+          "following_count": 327,
+          "like_count": 169,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 378
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T15:19:09.000Z",
+        "description": "我喜欢数字8我喜欢你们\n炸玉，2012.8.12，含od自伤及精神病内容，所发的推文不经过大脑思考审查，冒犯到你很抱歉q.q\n爷爷奶奶爸爸妈妈哥哥@shashatsi7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 73,
+                "username": "shashatsi7"
+              }
+            ]
+          }
+        },
+        "id": "2109664797616922624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116863417449644439",
+        "name": "炸玉8！代目",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109664797616922624/1791818428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109665346114424832/62CjYBtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 372,
+          "following_count": 192,
+          "like_count": 1239,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 613
+        },
+        "url": "",
+        "username": "konakoaaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

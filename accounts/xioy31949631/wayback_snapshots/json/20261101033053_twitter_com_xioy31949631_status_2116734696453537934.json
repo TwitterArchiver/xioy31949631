@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116734642749583360"
+      ]
+    },
+    "author_id": "1881022435795058688",
+    "conversation_id": "2116708223940219287",
+    "created_at": "2026-11-01T03:30:53.000Z",
+    "display_text_range": [
+      11,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T04:30:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116734696453537934"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2040814173794250752",
+          "start": 0,
+          "username": "sbcnm8964"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xxd2QGlT8t",
+          "end": 95,
+          "expanded_url": "https://x.com/xioy31949631/status/2116734696453537934/photo/1",
+          "media_key": "3_2116734642749583360",
+          "start": 72,
+          "url": "https://t.co/Xxd2QGlT8t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116734696453537934",
+    "in_reply_to_user_id": "2040814173794250752",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116734642749583360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116708223940219287",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sbcnm8964 我跟你这种傻子废什么话呢😂 还移民 我看是未定期回国的吧傻子 你真笑死我了 我不用工作也够我潇洒一生了 你真的唉笑死我了 https://t.co/Xxd2QGlT8t"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116734642749583360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAm8VDaMAA2-yq.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116734642749583360"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "conversation_id": "2116708223940219287",
+        "created_at": "2026-11-01T03:30:53.000Z",
+        "display_text_range": [
+          11,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:30:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116734696453537934"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2040814173794250752",
+              "start": 0,
+              "username": "sbcnm8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xxd2QGlT8t",
+              "end": 95,
+              "expanded_url": "https://x.com/xioy31949631/status/2116734696453537934/photo/1",
+              "media_key": "3_2116734642749583360",
+              "start": 72,
+              "url": "https://t.co/Xxd2QGlT8t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116734696453537934",
+        "in_reply_to_user_id": "2040814173794250752",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116734642749583360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116708223940219287",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sbcnm8964 我跟你这种傻子废什么话呢😂 还移民 我看是未定期回国的吧傻子 你真笑死我了 我不用工作也够我潇洒一生了 你真的唉笑死我了 https://t.co/Xxd2QGlT8t"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040814173794250752",
+        "conversation_id": "2116708223940219287",
+        "created_at": "2026-11-01T01:45:41.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T02:45:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116708223940219287"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xioy31949631/s…",
+              "end": 132,
+              "expanded_url": "https://twitter.com/xioy31949631/status/2116095339312853365",
+              "start": 109,
+              "url": "https://t.co/lBZmzX9OKt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116708223940219287",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116095339312853365",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你他妈一辈子能凑得起投资移民的钱 我跟你姓 14岁生日礼物北京一套房 然后大哥跟我说用的是安卓手机 然后还od 你不会觉得我不认识北京稍微有钱一点的吧 都不用有钱人  稍微有正常工作的人都不至于像你们一样做一个吸毒蛆 https://t.co/lBZmzX9OKt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116734696453537934",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 317,
+          "like_count": 169,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 361
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-05T15:30:04.000Z",
+        "description": "大家好我是谭振阳\n370283198811084378\n 本人实名上网反对一切od野狗 你们这帮被日本亚文化毒害的神人可以来找你野爹我对线\n女儿推特账号 \n@crossyangshe",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 78,
+                "username": "crossyangshe"
+              }
+            ]
+          }
+        },
+        "id": "2040814173794250752",
+        "is_identity_verified": false,
+        "location": "俄勒冈",
+        "most_recent_tweet_id": "2116734024014332387",
+        "name": "实名上网谭振阳",
+        "pinned_tweet_id": "2116218008507146252",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116682112741072896/JI4bm3P1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 61,
+          "like_count": 465,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 349
+        },
+        "url": "",
+        "username": "sbcnm8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2116795580450209812",
+    "created_at": "2026-11-01T10:29:23.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:29:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116840017935122818"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1629688479805489152",
+          "start": 0,
+          "username": "fucknimade"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116840017935122818",
+    "in_reply_to_user_id": "1629688479805489152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116834172102930795",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fucknimade 好呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2116795580450209812",
+        "created_at": "2026-11-01T10:29:23.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:29:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116840017935122818"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1629688479805489152",
+              "start": 0,
+              "username": "fucknimade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116840017935122818",
+        "in_reply_to_user_id": "1629688479805489152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116834172102930795",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fucknimade 好呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1629688479805489152",
+        "conversation_id": "2116795580450209812",
+        "created_at": "2026-11-01T10:06:10.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116834172102930795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1881022435795058688",
+              "start": 0,
+              "username": "xioy31949631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116834172102930795",
+        "in_reply_to_user_id": "1881022435795058688",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116795580450209812",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xioy31949631 互fo(o^^o)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n遵规守法合理拿药\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116840017935122818",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 412,
+          "following_count": 326,
+          "like_count": 169,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 371
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T03:43:13.000Z",
+        "description": "爱理是你的网络天使，你可以选择在乎爱理，或者践踏爱理/丁香@AiriandLilac\n🚪99纯绿/互fo查成分",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 29,
+                "username": "AiriandLilac"
+              }
+            ]
+          }
+        },
+        "id": "1629688479805489152",
+        "is_identity_verified": false,
+        "location": "妈妈的子宫里",
+        "most_recent_tweet_id": "2116837767288393827",
+        "name": "爱理",
+        "pinned_tweet_id": "2115123750459101412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629688479805489152/1792738265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113523538196054016/eLRc5MTG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193,
+          "following_count": 147,
+          "like_count": 5821,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 1289
+        },
+        "url": "",
+        "username": "fucknimade",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

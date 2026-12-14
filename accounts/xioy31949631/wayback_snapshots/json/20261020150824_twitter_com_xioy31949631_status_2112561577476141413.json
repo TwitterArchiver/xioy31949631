@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2112504369442922571",
+    "created_at": "2026-10-20T15:08:24.000Z",
+    "display_text_range": [
+      27,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T16:08:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112561577476141413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090508242518487040",
+          "start": 0,
+          "username": "Raindropmuii"
+        },
+        {
+          "end": 26,
+          "id": "2079361578588368896",
+          "start": 14,
+          "username": "tianyiyi822"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112561577476141413",
+    "in_reply_to_user_id": "2090508242518487040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112504369442922571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raindropmuii @tianyiyi822 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2112504369442922571",
+        "created_at": "2026-10-20T15:08:24.000Z",
+        "display_text_range": [
+          27,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112561577476141413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090508242518487040",
+              "start": 0,
+              "username": "Raindropmuii"
+            },
+            {
+              "end": 26,
+              "id": "2079361578588368896",
+              "start": 14,
+              "username": "tianyiyi822"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112561577476141413",
+        "in_reply_to_user_id": "2090508242518487040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112504369442922571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raindropmuii @tianyiyi822 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090508242518487040",
+        "conversation_id": "2112504369442922571",
+        "created_at": "2026-10-20T11:21:04.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112504369442922571"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112504369442922571",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1839,
+          "like_count": 81,
+          "quote_count": 1,
+          "reply_count": 73,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "庆祝百fo抽奖帖\n一等奖:66CNY 一名\n二等奖:33CNY 一名\n三等奖:11CNY 三名\n关注转发点赞评论即可参与  10月24日零点开奖 由Gork开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "你好呀我叫小雨\n初三休学在家/双向/精分/od/自伤/喜欢东方project/音游\n只回fo同类 直fo就是喜欢泥 漏掉请私信\n学习药理ing 不提供任何药代\nip北京顺义 线下查无此人\n想加我墙内的私信我就好啦",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "出生2012.7,30",
+        "most_recent_tweet_id": "2112561584270872591",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111865098788802560/LhZQ5MyW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 196,
+          "like_count": 151,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 237
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T18:40:04.000Z",
+        "description": "=三三\n一个双相和重度焦虑的问题儿童。\n我的天呐，不挽春大人@S4UFML",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 30,
+                "username": "S4UFML"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raindropmuii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raindropmuii",
+                "start": 0,
+                "url": "https://t.co/QjTwJgM8Ho"
+              }
+            ]
+          }
+        },
+        "id": "2090508242518487040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112540394559033492",
+        "name": "Ritsuka",
+        "pinned_tweet_id": "2111613257035460674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090508242518487040/1791773858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 185,
+          "like_count": 1887,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 1007
+        },
+        "url": "https://t.co/QjTwJgM8Ho",
+        "username": "Raindropmuii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T00:25:27.000Z",
+        "description": "What am I\n我是...（很多的自我介绍）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tianyiyi1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tianyiyi1",
+                "start": 0,
+                "url": "https://t.co/r29080fl2T"
+              }
+            ]
+          }
+        },
+        "id": "2079361578588368896",
+        "is_identity_verified": false,
+        "location": "离地100000m",
+        "most_recent_tweet_id": "2112553700778533280",
+        "name": "jiayua",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079361578588368896/1790521164",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106947172755505152/9lI8cTFX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 250,
+          "following_count": 766,
+          "like_count": 5110,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 460
+        },
+        "url": "https://t.co/r29080fl2T",
+        "username": "tianyiyi822",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

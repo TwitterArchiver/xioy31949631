@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2112453236976439563",
+    "created_at": "2026-10-20T07:57:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T08:57:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112453236976439563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1908485213325582337",
+          "start": 3,
+          "username": "qi06190610"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112453236976439563",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112415129971065234",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qi06190610: 玩推特第一天：哇塞有好多外国人呀\n第二天：od是什么意思？\n第三天：愈美和普瑞要吃多少？\n第四天：想吃阿片…（ ）阿片类都有什么？\n第五天：白兔bron是不是要吃半瓶？\n第六天：ally，1161，iso，mixpr是什么物质？\n第七天：吃all…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2112453236976439563",
+        "created_at": "2026-10-20T07:57:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:57:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112453236976439563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1908485213325582337",
+              "start": 3,
+              "username": "qi06190610"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112453236976439563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112415129971065234",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qi06190610: 玩推特第一天：哇塞有好多外国人呀\n第二天：od是什么意思？\n第三天：愈美和普瑞要吃多少？\n第四天：想吃阿片…（ ）阿片类都有什么？\n第五天：白兔bron是不是要吃半瓶？\n第六天：ally，1161，iso，mixpr是什么物质？\n第七天：吃all…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2112415129971065234",
+        "created_at": "2026-10-20T05:26:28.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:26:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112415129971065234"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112415129971065234",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1139,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "玩推特第一天：哇塞有好多外国人呀\n第二天：od是什么意思？\n第三天：愈美和普瑞要吃多少？\n第四天：想吃阿片…（ ）阿片类都有什么？\n第五天：白兔bron是不是要吃半瓶？\n第六天：ally，1161，iso，mixpr是什么物质？\n第七天：吃ally和iso是不是要吃点止吐剂？\n第八天：彻底变成od蛆……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "你好呀我叫小雨\n初三休学在家/双向/精分/od/自伤/喜欢东方project/音游\n只回fo同类 直fo就是喜欢泥 漏掉请私信\n学习药理ing 不提供任何药代\nip北京顺义 线下查无此人\n想加我墙内的私信我就好啦",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "出生2012.7,30",
+        "most_recent_tweet_id": "2112453236976439563",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111865098788802560/LhZQ5MyW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 195,
+          "like_count": 151,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 230
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "欢迎互fo喵w 只回同类喵\n18↑｜infp｜抑郁｜焦虑｜💊🩸｜bsd太宰爱情向梦女、超天酱亲情向梦女  偶尔会发一些梦向        \n请自觉避雷喵w",
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "距离你500m",
+        "most_recent_tweet_id": "2112435765695156618",
+        "name": "鸠",
+        "pinned_tweet_id": "2104964852179685532",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1792399567",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109962218640998400/5XqV7oBQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 126,
+          "like_count": 1224,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 192
+        },
+        "url": "",
+        "username": "qi06190610",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

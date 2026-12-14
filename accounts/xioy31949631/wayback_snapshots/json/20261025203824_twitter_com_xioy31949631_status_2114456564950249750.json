@@ -1,0 +1,151 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1881022435795058688",
+    "conversation_id": "2114456564950249750",
+    "created_at": "2026-10-25T20:38:24.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T21:38:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114456564950249750"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1905850606813855744",
+          "start": 3,
+          "username": "MukdenskiiZhu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114456564950249750",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "中奖者@MukdenskiiZhu 没有抽到的不要不开心以后还会有的呀！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881022435795058688",
+        "conversation_id": "2114456564950249750",
+        "created_at": "2026-10-25T20:38:24.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T21:38:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114456564950249750"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1905850606813855744",
+              "start": 3,
+              "username": "MukdenskiiZhu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114456564950249750",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "中奖者@MukdenskiiZhu 没有抽到的不要不开心以后还会有的呀！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "努力寻找活着的意义\n12年休学oder",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114456564950249750",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2109805703817036276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114224381476179968/px8JWGuI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 256,
+          "like_count": 160,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 288
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-29T05:13:44.000Z",
+        "description": "",
+        "id": "1905850606813855744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114436100962103683",
+        "name": "星空的花朵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1905850606813855744/1791372607",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107795600423223296/HHJ8JHFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 171,
+          "like_count": 259,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 247
+        },
+        "url": "",
+        "username": "MukdenskiiZhu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
